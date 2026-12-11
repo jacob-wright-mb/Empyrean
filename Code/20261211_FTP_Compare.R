@@ -2,12 +2,14 @@ require(data.table)
 require(stringr)
 library(readxl)
 
+CP_year <- '2026'
+CP_month <- '11'
+CP_day <- '30'
+
+ftp_new <- read.csv("./FTP_Compare/2026/20261130/20261130_FTP.csv")
 
 
-ftp_new <- read.csv("C:/Local Files/Empyrean_local/2026/20261031/FTP/20261031_FTP.csv")
-
-
-ftp_old <- read.csv("C:/Local Files/Empyrean_local/2026/20261031/FTP/20260930_FTP_v01.csv")
+ftp_old <- read.csv("./FTP_Compare/2026/20261130/20261031_FTP.csv")
 
 
 # secid_map <- read_excel("C:/Local Files/ftp_compare/20260331_ftp_secid_map.xlsx")
